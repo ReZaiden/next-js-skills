@@ -1,0 +1,17 @@
+{
+  "name": "nextjs-frontend-skill",
+  "displayName": "Next.js Mobile-First UI/UX & Engineering Skills",
+  "version": "1.0.0",
+  "description": "Opinionated Next.js 15+ App Router rules and modular skills for mobile-first 440px app-shell UI (with responsive desktop option), OLED dark/paper light tokens, bottom-sheet modals, minimal-text cards, RTL/LTR support, versioned PWA, SEO, API auth, and standalone Docker.",
+  "author": {
+    "name": "ReZaiden",
+    "url": "https://github.com/ReZaiden"
+  },
+  "homepage": "https://github.com/ReZaiden/next-js-skills",
+  "repository": "https://github.com/ReZaiden/next-js-skills",
+  "suggestedPrompts": [
+    "Bootstrap a new Next.js 15+ mobile-first frontend with OLED dark/light tokens, ZoomGuard, and Docker",
+    "Build a feature page with minimal-text cards, infinite scroll, and bottom-sheet filter/sort modals",
+    "Review this Next.js frontend for design-token drift, touch hover bugs, asset versioning, and PWA/SEO gaps"
+  ]
+}
